@@ -16,13 +16,13 @@ raw <- Read10X_h5(
 # Initialize the Seurat object with the raw (non-normalized data)
 
 raw <- CreateSeuratObject(counts = raw, 
-                            project = "seema_rna_seq",  #edit this
+                            project = #unique identifier,
                             min.cells = 3, min.features = 200)
 
 # Add sample identifier to meta data
 
-raw$sample <- "927-1" 
-raw$strain <- "1"
+raw$sample <- # sample name 
+raw$strain <- # mouse strain
 head(raw@meta.data, 5)
 
 # --- 2. Data QC ---
@@ -41,7 +41,7 @@ v_f + v_c + v_mt #save as "v_raw.pdf"
 # Visualization of feature-feature relationships in a scatterplot
 # nCount_RNA and nFeature_RNA should be linear
 
-raw1 <- FeatureScatter(raw, feature1 = "nCount_RNA", feature2 = "percent.mt") + NoLegend()
+raw1 <- FeatureScatter(raw, feature1 = "nFeature_RNA", feature2 = "percent.mt") + NoLegend()
 raw2 <- FeatureScatter(raw, feature1 = "nCount_RNA", feature2 = "nFeature_RNA") + NoLegend()
 raw1 + raw2 #save as "f_raw.pdf" 
 
@@ -65,7 +65,7 @@ dbl2 <- FeatureScatter(qc, feature1 = "nCount_RNA", feature2 = "nFeature_RNA") +
 dbl1 + dbl2 #save as "f_dbl.pdf"
 
 # Convert your obj to a unique sample name
-s2 <- qc  #edit the sample name
+s <- qc  #edit the sample name
 
 #Save file
-saveRDS(s2, file = "/Users/RARICH5/seema_rna_seq/sample_data/927-1/qc/s2.rds")
+saveRDS(s, file = #path for save location)
