@@ -10,7 +10,7 @@ library(SingleCellExperiment)
 # Load the h5 file that you downloaded from CellRanger using the file directory
 
 raw <- Read10X_h5(
-  "/Users/RARICH5/seema_rna_seq/sample_data/927-1/cell_ranger/filtered_feature_bc_matrix.h5" #edit dir
+  # add file path
   )
 
 # Initialize the Seurat object with the raw (non-normalized data)
