@@ -1,4 +1,4 @@
-b_panels <- list(
+b_panel <- list(
   b.b1 = list( #B-1 cells
     pos = c("Spn", "Itgam", "Cd5", "Arid3a",              #B-1 check
             "Cd19", "Cd79a", "Cd79b"),                    #B cell confirm
