@@ -8,9 +8,9 @@ umap_ef
 
 ef_check <- list( cycling = c("Dtl", "Uhrf1", "Hells", "Mcm3", "Mki67", "Top2a"), # cycling
                   b.pc = c("Irf4", "Prdm1", "Xbp1", "Sdc1", "Jchain"),            # plasma commitment
-                  b.act = c("Myc", "Cd69", "Cd83", "Nr4a1", "Nfkbid"),   # activation / positioning
+                  b.act = c("Myc", "Cd69", "Cd83", "Nr4a1", "Nfkbid"),            # activation / positioning
                   b.gc = c("Bcl6", "S1pr2", "Gcsam", "Cxcr4", "Aicda"),           # GC
-                  Ig.iso = c("Ighm", "Ighg1", "Ighg2c", "Ighg2b", "Ighg3"),                   # isotype
+                  Ig.iso = c("Ighm", "Ighg1", "Ighg2c", "Ighg2b", "Ighg3"),       # isotype
                   b.cell = c("Cd19", "Cd79a", "Cd79b")                            # B cell identity
                   )
 
